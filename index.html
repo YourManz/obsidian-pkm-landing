@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian PKM Starter Kit — Your Second Brain, Ready on Day One</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #f0f0f0; }
+    .hero { max-width: 680px; margin: 0 auto; padding: 80px 24px 60px; text-align: center; }
+    .eyebrow { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #888; margin-bottom: 20px; }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+    h1 span { color: #7fff6e; }
+    .sub { font-size: 1.15rem; color: #aaa; line-height: 1.6; margin-bottom: 40px; }
+    .cta-wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .cta { display: inline-block; background: #7fff6e; color: #0f0f0f; font-weight: 700; font-size: 1rem;
+           padding: 14px 32px; border-radius: 8px; text-decoration: none; transition: opacity .15s; }
+    .cta:hover { opacity: .85; }
+    .price-note { font-size: .85rem; color: #666; }
+    .proof { max-width: 680px; margin: 0 auto; padding: 0 24px 60px; }
+    .proof h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 24px; text-align: center; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .card { background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 10px; padding: 20px; }
+    .card .icon { font-size: 1.5rem; margin-bottom: 10px; }
+    .card h3 { font-size: .95rem; font-weight: 600; margin-bottom: 6px; }
+    .card p { font-size: .85rem; color: #888; line-height: 1.5; }
+    .contact { max-width: 480px; margin: 0 auto; padding: 0 24px 80px; }
+    .contact h2 { font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; text-align: center; }
+    form { display: flex; flex-direction: column; gap: 12px; }
+    input, textarea { background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 8px;
+                      color: #f0f0f0; font-size: .95rem; padding: 12px 14px; width: 100%; }
+    input:focus, textarea:focus { outline: 2px solid #7fff6e; border-color: transparent; }
+    textarea { resize: vertical; min-height: 90px; }
+    button[type=submit] { background: #7fff6e; color: #0f0f0f; font-weight: 700; font-size: 1rem;
+                          padding: 13px; border: none; border-radius: 8px; cursor: pointer; }
+    footer { text-align: center; padding: 24px; font-size: .8rem; color: #444; }
+    @media (max-width: 480px) { .hero { padding: 60px 20px 40px; } }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <p class="eyebrow">Obsidian PKM Starter Kit</p>
+  <h1>Your Second Brain, <span>Ready on Day One</span></h1>
+  <p class="sub">A complete Obsidian vault structure — folders, templates, MOCs, Dataview queries — so you skip the setup and start thinking.</p>
+  <div class="cta-wrap">
+    <a href="https://kobeneilson.gumroad.com/l/erdec" class="cta">Get the Kit — $19 →</a>
+    <span class="price-note">One-time payment. Instant download. Works with Obsidian 1.x.</span>
+  </div>
+</section>
+
+<section class="proof">
+  <h2>Everything you need to start writing, not configuring</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🗂️</div>
+      <h3>Pre-built Folder Structure</h3>
+      <p>INBOX, Areas, Projects, Resources, Archive — the proven PARA layout, wired up and ready to drop notes into immediately.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📝</div>
+      <h3>10 Templater Templates</h3>
+      <p>Daily note, meeting, book, person, project, weekly review, monthly review, fleeting note, literature note, permanent note — all with real Templater syntax and useful prompts.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📊</div>
+      <h3>5 Dataview Dashboards</h3>
+      <p>Home MOC, active projects, people CRM, book tracker, and a tasks rollup — dynamic tables that update automatically as you add notes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM — replace FORMSPREE_ID with real ID from formspree.io -->
+<section class="contact">
+  <h2>Questions? Send me a message.</h2>
+  <form action="https://formspree.io/f/FORMSPREE_ID" method="POST">
+    <input type="text" name="name" placeholder="Your name" required>
+    <input type="email" name="email" placeholder="Email address" required>
+    <textarea name="message" placeholder="Ask anything about the kit or compatibility with your setup."></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  &copy; 2026 Kobe Neilson &mdash;
+  <a href="mailto:kobeneilson@gmail.com" style="color:#666;">kobeneilson@gmail.com</a>
+  &mdash; Canada
+</footer>
+
+</body>
+</html>
